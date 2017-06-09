@@ -1,1 +1,1 @@
-hi
+You wake up in an undisclosed location to discover that you are trapped in a maze-like building. A horrible abomination lurks the halls. You must find the key to unlock the exit to successfully escape without being caught by the monster.
