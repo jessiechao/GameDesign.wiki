@@ -1,0 +1,1 @@
+Chimera is a game that can be appealing to those who love to play horror games, regardless of gender or geographic location. It is recommended for older audiences to play, preferably teams since it is a game that involves horror. Older audiences (ages 60+) should be wary of the game, where jumpscares may happen. It is a game created for horror gamers who love a good scare.
