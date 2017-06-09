@@ -1,0 +1,1 @@
+Chimera can be played on any personal computer that uses a standard keyboard. We chose this platform because many different keys are needed for the player to control. The keyboard controls needed for this game are the spacebar, up arrow, down arrow, right arrow, left arrow, 'w', 'a', 's', and 'd' as well as a mouse to look around.
