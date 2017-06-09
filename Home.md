@@ -1,8 +1,8 @@
-# Design History
-# Overview and Vision Statement
-# Audience
-# Platform
-# Gameplay
-# Characters
-# Story
-# Media List
+# [Design History](https://github.com/jessiechao/GameDesign/wiki/Design-History)
+# [Overview and Vision Statement](https://github.com/jessiechao/GameDesign/wiki/Overview-and-Vision-Statement)
+# [Audience](https://github.com/jessiechao/GameDesign/wiki/Audience)
+# [Platform](https://github.com/jessiechao/GameDesign/wiki/Platform)
+# [Gameplay](https://github.com/jessiechao/GameDesign/wiki/Gameplay)
+# [Characters](https://github.com/jessiechao/GameDesign/wiki/Characters)
+# [Story](https://github.com/jessiechao/GameDesign/wiki/Story)
+# [Media List](https://github.com/jessiechao/GameDesign/wiki/Media-List)
